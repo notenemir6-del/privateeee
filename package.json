@@ -1,0 +1,11 @@
+{
+  "name": "memecoin-alerts",
+  "version": "1.0.0",
+  "description": "Custom-condition memecoin notifications: web dashboard + Telegram",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "MOCK=1 node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
